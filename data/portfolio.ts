@@ -37,7 +37,7 @@ export const projects = [
     kind: "SI",
     duration: "5개월",
     description: "Vue.js 기반 CKD몰 구축에 참여했습니다. 구현 과정에서 Claude를 개발 보조 도구로 활용했습니다.",
-    technologies: ["Vue.js"],
+    technologies: ["Java", "Vue.js", "TypeScript"],
   },
 ];
 
