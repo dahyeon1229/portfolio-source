@@ -12,7 +12,7 @@ export const projects = [
     name: "통합관리시스템",
     kind: "SI",
     duration: "6개월",
-    description: "제주개발공사 통합관리시스템 구축에 참여했습니다.",
+    description: "제주개발공사 통합관리시스템 계약 파트 구축에 참여했습니다.",
     technologies: ["Java", "Nexacro"],
   },
   {
