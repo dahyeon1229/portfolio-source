@@ -20,7 +20,7 @@ export const projects = [
     name: "전자청약시스템 및 청약센터",
     kind: "SM",
     duration: "1년",
-    description: "전자청약시스템과 청약센터의 운영·유지보수에 참여했습니다. 전자청약시스템에는 Java와 Nexacro를, 청약센터에는 JSP를 사용했습니다.",
+    description: "전자청약시스템과 청약센터의 운영·유지보수·기능개선에 참여했습니다. 전자청약시스템에는 Java와 Nexacro를, 청약센터에는 JSP를 사용했습니다.",
     technologies: ["Java", "Nexacro", "JSP"],
   },
   {
